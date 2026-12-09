@@ -6,6 +6,10 @@
 
 A program that writes a tight 72-hour, zero-capital playbook for earning a first $500 with an AI coding assistant.
 
+## How the playbook works
+
+The plan targets 4 clients at $125 each. First, build a free demo booking page, then find clinics without online booking, send 40 outreach emails, and close each sale via Stripe — no upfront spend, just 72 hours of focused work.
+
 ## Run it
 
 ```sh

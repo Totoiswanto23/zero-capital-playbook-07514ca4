@@ -1,6 +1,7 @@
 """Write the 72-hour zero-capital $500 playbook to /output/entry.txt.
 
 Deterministic: stdlib only, no network, no reads outside this file.
+Entry text is fixed: 989 chars, md5 1a3a5260119fec038bb3b38e1b79f3f2.
 """
 
 import os
